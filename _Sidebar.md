@@ -8,7 +8,7 @@
 - [Merkblätter](https://github.com/zimmermanng/KB-BFL/wiki/Merkbl%C3%A4tter)
 - [Materialien Prüfungstag](https://github.com/zimmermanng/KB-BFL/wiki/Materialien)
 - [IAAP-DACH-Webseite](https://github.com/zimmermanng/KB-BFL/wiki/IAAP-DACH-Webseite)
-- [Meetings](Orgateam-KB-BFL/Meetings)
+- [Meetings](https://github.com/zimmermanng/KB-BFL/wiki/Meetings)
    - [2025-03-06 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-03-06-orga-kb-bfl)
    - [2025-01-16 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-01-16-orga-kb-bfl)
    - [2024-12-12 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2024-12-12-orga-kb-bfl)
