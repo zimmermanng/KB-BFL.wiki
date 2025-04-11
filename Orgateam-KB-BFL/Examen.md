@@ -1,17 +1,8 @@
-## Prüfungsorte und -termine
-### 2. Prüfungsrunde
-- Do. 20.03.2025 um 14:00 Uhr: Universität Siegen
-- Fr. 21.03.2025 um 14:00 Uhr: HFC Human-Factors-Consult Berlin
-- Fr. 21.03.2025 um 14:00 Uhr: tollwerk Nürnberg
-- Mo. 24.03.2025 um 14:00 Uhr: Universität Bielefeld
-- Do. 27.03.2025 um 14:00 Uhr: Johannes Kepler Universität Linz
-- Fr. 04.04.2025 um 14:00 Uhr: Hochschule der Medien Stuttgart
+## Prüfungsrunden
 
-### 1. Prüfungsrunde
-- HdM Stuttgart am Fr 29.11. um 14.00 Uhr
-- TU Chemnitz am Di 26.11. um 10.00 Uhr
-- Uni Siegen am Do 28.11. um 10.00 Uhr
-- Uni Bielefeld am Di 26.11 um 14:00 Uhr
+- [Prüfungen ws2025](https://github.com/zimmermanng/KB-BFL/wiki/Pr%C3%BCfungen-ws2025)
+- [Prüfungen ss2025](https://github.com/zimmermanng/KB-BFL/wiki/Pr%C3%BCfungen-ss2025)
+- [Prüfungen ws2024](https://github.com/zimmermanng/KB-BFL/wiki/Pr%C3%BCfungen-ws2024)
 
 Siehe Ticket #20 
 
