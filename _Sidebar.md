@@ -13,7 +13,6 @@
    - [2025-01-16 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-01-16-orga-kb-bfl)
    - [2024-12-12 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2024-12-12-orga-kb-bfl)
    - [2024-11-20 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2024-11-20-orga-kb-bfl)
-   - [2024-11-20 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2024-11-20-orga-kb-bfl)
    - [2024-10-17 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2024-10-17-orga-kb-bfl)
    - [2024-09-18 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2024-09-18-orga-kb-bfl)
    - [2024-08-14 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2024-08-14-orga-kb-bfl)
