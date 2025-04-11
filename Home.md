@@ -6,8 +6,6 @@
 ## Inhaltsverzeichnis
 - [Lernkurs](https://github.com/zimmermanng/KB-BFL/wiki/Lernkurs)
 - [Examen](https://github.com/zimmermanng/KB-BFL/wiki/Examen)
-   - [Prüfungen-SS2025](https://github.com/zimmermanng/KB-BFL/wiki/Pr%C3%BCfungen-ss2025)
-   - [Prüfungen-WS2025](https://github.com/zimmermanng/KB-BFL/wiki/Pr%C3%BCfungen-ws2025)
 - [Werbung](https://github.com/zimmermanng/KB-BFL/wiki/Werbung)
 - [Merkblätter](https://github.com/zimmermanng/KB-BFL/wiki/Merkbl%C3%A4tter)
 - [Materialien Prüfungstag](https://github.com/zimmermanng/KB-BFL/wiki/Materialien)
