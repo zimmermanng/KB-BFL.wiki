@@ -1,6 +1,7 @@
-Alle Merkblätter sind an diesem zentralen Ablageort auf der Cloud: https://cloud.mi.hdm-stuttgart.de/index.php/s/6gm2szNjGY6ZoEP
+Alle Merkblätter sind an diesem zentralen Ablageort auf der Cloud: https://cloud.mi.hdm-stuttgart.de/index.php/s/6gm2szNjGY6ZoEP  
+Nach jeder Änderung muss die Versionsnummer und das Änderungsdatum angepasst werden!
 
-siehe Ticket #25 Merkblätter erstellen:
+Die aktuelle Version der Merkblätter sind immer auf der Website von IAAP D-A-CH verlinkt: https://iaap-dach.org/knowledge-badges/barrierefrei-lehren.html
 
 - Merkblatt für Host-Organisationen
 - Merkblatt für Aufsichtspersonen
