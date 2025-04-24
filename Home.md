@@ -6,3 +6,12 @@
 ## Ticketübersicht
 
 Die Tickets findet ihr im alten Gitlab unter dem Menüpunkt "Issues": [Ticketübersicht](https://gitlab.bf-hdm.de/shuffle/ap-07/-/issues/?sort=title_asc&state=opened&label_name%5B%5D=Orgateam&first_page_size=20)
+
+## NDAs für Orgateam-Mitarbeitende
+- [x] Anja
+- [x] Ann-Katrin
+- [x] Laura
+- [x] Sven
+- [x] Uwe
+- [ ] Michael?
+- [ ] Wer noch?
