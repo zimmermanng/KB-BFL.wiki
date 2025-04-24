@@ -1,0 +1,13 @@
+- The Knowledge Badge program runs as “Professional Development”, not as “Certification”.
+- Currently, the knowledge badge is free. In the future, the fee for the knowledge badge (if any) will go back to DACH to 90%.
+- MoU with Telekom or successor in parallel: Already starting with KB-BFL in good faith.
+- The announcements for KB-BFL should be updated to promote IAAP Global.
+- GDPR form needs to include the information that the contact information will be stored on a Microsoft server (AWS), and Credly badge server (Pearson).
+- This year, the IAAP-DACH Knowledge Checking Exam will be hosted on Moodle by the DACH Chapter.
+- The DACH Chapter and IAAP Chapter Manager will explore the transition of the test to IAAP platform.
+- Both parties agree that the minimum passing score is 75% of the questions.
+- The DACH Chapter must designate a person responsible for sending names, emails and exam results to the IAAP Professional Education coordinator for those - who passed.
+- IAAP will provide a badge to applicants who achieve a passing grade on the exam.
+- The badge will reflect version (1, 2, etc) rather than a specific year.
+- There is no expiration for the badge; it will only indicate the version
+- The test version will be updated based on changes to the content defined by the SME designated by the DACH Chapter.
