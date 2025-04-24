@@ -39,11 +39,3 @@ Kurseinstellungen müssen vor jeder Prüfungsrunde überprüft werden, siehe Tic
 
 - Badge und Zertifikat wird von IAAP ausgestellt
 - Prüfungsergebnisse müssen an IAAP weitergeleitet werden
-
-## NDAs für Orgateam-Mitarbeitende
-- [x] Anja
-- [x] Ann-Katrin
-- [x] Laura
-- [x] Sven
-- [x] Uwe
-- [ ] Michael?
