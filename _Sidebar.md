@@ -10,6 +10,7 @@
 - [Merkblätter](https://github.com/zimmermanng/KB-BFL/wiki/Merkbl%C3%A4tter)
 - [Informationen & Materialien zum Prüfungstag](https://github.com/zimmermanng/KB-BFL/wiki/Informationen-&-Materialien-zum-Pr%C3%BCfungstag)
 - [IAAP-DACH-Webseite](https://github.com/zimmermanng/KB-BFL/wiki/IAAP-DACH-Webseite)
+- [Vereinbarung mit IAAP Global](https://github.com/zimmermanng/KB-BFL/wiki/Vereinbarung-mit-IAAP-Global)
 - [Meetings](https://github.com/zimmermanng/KB-BFL/wiki/Meetings)
    - [2025-03-06 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-03-06-orga-kb-bfl)
    - [2025-01-16 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-01-16-orga-kb-bfl)
