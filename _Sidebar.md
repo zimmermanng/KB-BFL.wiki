@@ -6,7 +6,7 @@
    - [Prüfungen-WS2024](https://github.com/zimmermanng/KB-BFL/wiki/Pr%C3%BCfungen-ws2024)
 - [Werbung](https://github.com/zimmermanng/KB-BFL/wiki/Werbung)
 - [Merkblätter](https://github.com/zimmermanng/KB-BFL/wiki/Merkbl%C3%A4tter)
-- [Materialien Prüfungstag](https://github.com/zimmermanng/KB-BFL/wiki/Materialien)
+- [Informationen & Materialien zum Prüfungstag](https://github.com/zimmermanng/KB-BFL/wiki/Informationen-&-Materialien-zum-Pr%C3%BCfungstag)
 - [IAAP-DACH-Webseite](https://github.com/zimmermanng/KB-BFL/wiki/IAAP-DACH-Webseite)
 - [Meetings](https://github.com/zimmermanng/KB-BFL/wiki/Meetings)
    - [2025-03-06 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-03-06-orga-kb-bfl)
