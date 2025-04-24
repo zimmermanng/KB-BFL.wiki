@@ -8,7 +8,7 @@
 - [Examen](https://github.com/zimmermanng/KB-BFL/wiki/Examen)
 - [Werbung](https://github.com/zimmermanng/KB-BFL/wiki/Werbung)
 - [Merkblätter](https://github.com/zimmermanng/KB-BFL/wiki/Merkbl%C3%A4tter)
-- [Materialien Prüfungstag](https://github.com/zimmermanng/KB-BFL/wiki/Materialien)
+- [Informationen & Materialien zum Prüfungstag](https://github.com/zimmermanng/KB-BFL/wiki/Informationen-&-Materialien-zum-Pr%C3%BCfungstag)
 - [IAAP-DACH-Webseite](https://github.com/zimmermanng/KB-BFL/wiki/IAAP-DACH-Webseite)
 - [Meetings](https://github.com/zimmermanng/KB-BFL/wiki/Meetings)
 
