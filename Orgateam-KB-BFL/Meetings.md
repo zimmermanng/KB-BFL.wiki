@@ -1,7 +1,7 @@
-**Nächstes Meeting:** Offen  
+**Nächstes Meeting:** Fr. 16.05. um 11.30-12.30 Uhr  
 **ZOOM-Raum:** https://hdm-stuttgart-de.zoom-x.de/my/gzimmermann?pwd=b3FWOThhT1c3SklWTHQyMnFSRjhKZz09
 
-- [2025-05-xx Orga KB-BFL]()
+- [2025-05-16 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-05-16-orga-kb-bfl)
 - [2025-03-06 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-03-06-orga-kb-bfl)
 - [2025-01-16 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-01-16-orga-kb-bfl)
 - [2024-12-12 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2024-12-12-orga-kb-bfl)
