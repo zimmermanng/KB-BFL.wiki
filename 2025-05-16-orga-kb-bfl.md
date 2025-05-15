@@ -4,13 +4,21 @@
 - **Fehlend:**   
 
 ## Agenda
-- Evaluation der letzten Prüfungsrunde (Anja)
 - Umzug auf github.com
+- Evaluation der letzten Prüfungsrunde (Anja)
+- PDF-Bescheinigung
 - Planung der nächsten Prüfungsrunde (1.9.-19.10.2025)
 - Revision des Onlinekurses https://mooc.hdm-stuttgart.de/course/view.php?id=43
 - Revision der Prüfungsfragen
 - Credly-Plattform & Datenschutz
 
+## PDF-Bescheinigung
+- IAAP Global ist damit einverstanden, dass wir die PDF-Bescheinigungen versenden dürfen
+  - _"As we discussed previously, we agreed that this year the PDF certificate will be issued by the DACH Chapter together with the school, using the graphics we shared with you for the Badge."_
+- Bescheinigungen an Prüflinge wurden per Mail versandt:
+  - 14.05.2025: Teilnehmenden der 1. Prüfungsrunde erhalten aktualisierte Bescheinigung
+  - 15.05.2025: Teilnehmenden der 2. Prüfungsrunde erhalten Bescheinigung
+- Zukünftig wieder über Moodle-Examenskurs?
 
 ## Prüfungszeitraum 1.9.-19.10.2025
 - Möglichst MuC mit einbeziehen (Anfang Sep.). !! Gottfried: Mit Uwe Dombeck reden wegen Raum, evtl. auch mit MuC-Orgateam. --> Grundsätzlich möglich
