@@ -42,3 +42,5 @@
 
 ## Nächstes Meeting
 Mo. 18.08 14:00 Uhr wieder auf ZOOM
+
+- Treffen zum Bearbeiten des Lernkurses: 28.07 13:00 Uhr
