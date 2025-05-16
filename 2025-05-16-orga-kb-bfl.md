@@ -4,6 +4,7 @@
 - **Fehlend:**   
 
 ## Agenda
+- Vorstellungsrunde
 - Umzug auf github.com
 - Evaluation der letzten Prüfungsrunde (Anja)
 - Planung der nächsten Prüfungsrunde (1.9.-19.10.2025)
