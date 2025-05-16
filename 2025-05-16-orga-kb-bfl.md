@@ -1,5 +1,5 @@
 - **Datum:** Fr. 16.05. um 11.30-12.30 Uhr  
-- **Anwesend:** Joschi, Gottfried, Michael, Anja, Andrea, Anton, Xenia, Sandra, Uwe, Laura  
+- **Anwesend:** Joschi, Gottfried, Michael, Anja, Andrea, Anton, Xenia, Sandra, Uwe, Laura, Manu  
 - **Entschuldigt:** Ann-Katrin  
 - **Fehlend:**   
 
@@ -16,6 +16,11 @@
 - Möglichst MuC mit einbeziehen (Anfang Sep.). !! Gottfried: Mit Uwe Dombeck reden wegen Raum, evtl. auch mit MuC-Orgateam. --> Grundsätzlich möglich
 - Sächsische Koordinierungsstelle
 - Prüfungsanmeldung zukünftig über IAAP D-A-CH?
+
+## Revision des Onlinekurses
+- Überarbeiten: 
+  - "Kognitive Behinderung" überarbeiten (Begrifflichkeiten)
+  - "Modul 4: Tooling Dokumente" nochmal überprüfen
 
 ## PDF-Bescheinigung & Credly-Badge
 - IAAP Global ist damit einverstanden, dass wir die PDF-Bescheinigungen versenden dürfen
