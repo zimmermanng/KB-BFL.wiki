@@ -1,7 +1,7 @@
 - **Datum:** Fr. 16.05. um 11.30-12.30 Uhr  
 - **Anwesend:** Joschi, Gottfried, Michael, Anja, Andrea, Anton, Xenia, Sandra, Uwe, Laura  
-- **Entschuldigt:**  
-- **Fehlend:** Ann-Katrin  
+- **Entschuldigt:** Ann-Katrin  
+- **Fehlend:**   
 
 ## Agenda
 - Vorstellungsrunde
