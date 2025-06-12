@@ -1,6 +1,6 @@
 - **Datum:** Fr. 16.05. um 11.30-12.30 Uhr  
-- **Anwesend:** Joschi, Gottfried, Michael, Anja, Andrea, Anton, Xenia, Sandra, Uwe, Laura, Manu  
-- **Entschuldigt:** Ann-Katrin  
+- **Anwesend:** Joschi, Gottfried, Michael, Anja, Andrea, Anton, Xenia, Sandra, Uwe, Laura, Manu, Claudius    
+- **Entschuldigt:** Ann-Katrin, Sven, Dina  
 - **Fehlend:**   
 
 ## Agenda
@@ -41,6 +41,8 @@
   - Was machen wir, wenn eine teilnehmende Person nicht möchte, dass wir Ihre Daten an IAAP Global/Credly weiterleiten? Darf die Person dann nicht mitschreiben? --> Datenschutzerklärung nochmal anpassen und Checkbox zur Anmeldung hinzufügen.
 
 ## Nächstes Meeting
-Mo. 18.08 14:00 Uhr wieder auf ZOOM
+Mo. 18.08 um 14:00 Uhr wieder auf ZOOM
 
-- Treffen zum Bearbeiten des Lernkurses: 28.07 13:00 Uhr
+Revision Onlinekurs, ggf. auch Prüfungsfragen
+- Kleines Team: Xenia, Anja, Andrea, Sandra, Laura, Gottfried
+- Meeting am Mo 28.07. um 13.00 Uhr
