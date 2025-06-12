@@ -1,4 +1,12 @@
 Prüfungsfenster: 01.09.-19.10.2025 (7 Wochen)
 
-Termine, Orte, Kontakte:
-- ??, Dresden, Koordinierungsstelle Chancengleichheit Sachsen (KCS), stefanie.dreiack@kc-sachsen.de
+
+Prüfungstermine, -standorte und Kontakte:
+* Berlin: 10.10.2025 um 14 Uhr (@Sandra)
+* Bielefeld: (@Michael)
+* Siegen: 09.10.2025 von 10-12 Uhr (@Sven)
+* Nürnberg: (@Joschi)
+* Chemnitz: 03.09.2025 um 14:00 Uhr --> im Anschluss an die MuC (@Uwe) 
+* Stuttgart: (@Gottfried)
+* Zürich: 04.09.2025 von 10-12 Uhr (@Manu & @Anton)
+* Linz: _voraussichtlich _ 03.09.2025 von 12-14 Uhr (@Andrea) 
