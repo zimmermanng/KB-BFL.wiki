@@ -2,11 +2,12 @@ Prüfungsfenster: 01.09.-19.10.2025 (7 Wochen)
 
 
 Prüfungstermine, -standorte und Kontakte:
-* Berlin: 10.10.2025 um 14:00 Uhr (@Sandra)
-* Bielefeld: (@Michael)
-* Siegen: 09.10.2025 von 10-12 Uhr (@Sven)
-* Nürnberg: 05.09.2025 um 14:00 Uhr (@Joschi)
-* Chemnitz: 03.09.2025 um 14:00 Uhr --> im Anschluss an die MuC (@Uwe) 
-* Stuttgart: 17.10.2025 um 14 Uhr (@Gottfried)
-* Zürich: 04.09.2025 von 10-12 Uhr (@Manu & @Anton)
-* Linz: _voraussichtlich _ 03.09.2025 von 12-14 Uhr (@Andrea) 
+
+* Johannes Kepler Universität Linz: Mi. 03.09.2025 um 12:00 Uhr (Andrea)
+* Technische Universität Chemnitz: Mi. 03.09.2025 um 14:00 Uhr (Uwe)
+* Eidgenössische Technische Hochschule Zürich: Do. 04.09.2025 um 10:00 Uhr (Manu & Anton)
+* tollwerk Nürnberg: Fr. 05.09.2025 um 14:00 Uhr (Joschi)
+* Universität Siegen: Do. 09.10.2025 von 10:00 Uhr (Sven)
+* HFC Human-Factors-Consult Berlin: Fr. 10.10.2025 um 14:00 Uhr (Sandra)
+* Hochschule der Medien Stuttgart: Fr. 17.10.2025 um 14:00 Uhr (Gotffried & Laura)
+* Universität Bielefeld: offen (Michael)
