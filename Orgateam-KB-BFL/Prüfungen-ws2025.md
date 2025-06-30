@@ -11,4 +11,3 @@ Prüfungstermine, -standorte und Kontakte:
 * Universität Siegen: Do. 09.10.2025 um 10:00 Uhr (Sven)
 * HFC Human-Factors-Consult Berlin: Fr. 10.10.2025 um 14:00 Uhr (Sandra)
 * Hochschule der Medien Stuttgart: Fr. 17.10.2025 um 14:00 Uhr (Gotffried & Laura)
-* Universität Bielefeld: offen (Michael)
