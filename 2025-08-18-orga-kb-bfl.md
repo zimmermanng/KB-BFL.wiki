@@ -5,6 +5,7 @@
 
 ## Agenda
 - Planung der nächsten Prüfungsrunde (1.9.-19.10.2025)
+- Gebärdensprachdolmetschende
 
 ## Prüfungszeitraum 1.9.-19.10.2025
 
@@ -40,12 +41,14 @@ Bisher 9 Anmeldungen:
 
 ### Vorbereitungen 
 
-Nach Anmeldeschluss erhalten alle Prüflinge nochmal eine Infomail mit dem Prüfungsort und Kontaktdaten, daher: 
+Nach Anmeldeschluss erhalten alle Prüflinge nochmal eine Infomail mit dem Prüfungsort und Kontaktdaten, daher:  
 **!! Bitte an alle:** Folgende Informationen bis **spätestens 1 Woche vor dem entsprechenden Prüfungstermin** an Laura (eppler@hdm-stuttgart.de) weiterleiten:
 - Genaue Angaben zum Prüfungsort: Adresse, Prüfungsraum, Gebäude sowie ggf. eine Wegbeschreibung.
 - Kontaktdaten der Aufsichtsperson(en) für den Fall, dass vor Ort Unterstützung benötigt wird: Name, E­-Mail und Telefon. 
 
-!! Laura: Nach Anmeldeschluss erhalten alle Hosts eine Mail mit allen wichtigen Infos (Anmeldungen etc.) und Materialien (Vorlage Protokollblatt & Teilnahmeliste, Anleitung Nachteilsausgleiche erstellen, etc.) zum Prüfungstag     
+[Informationen & Materialien zum Prüfungstag](https://github.com/zimmermanng/KB-BFL/wiki/Informationen-&-Materialien-zum-Pr%C3%BCfungstag)  
+!! Laura: Nach Anmeldeschluss erhalten alle Hosts eine Mail mit allen wichtigen Infos (Anmeldungen etc.) und Materialien (Vorlage Protokollblatt & Teilnahmeliste, Anleitung Nachteilsausgleiche erstellen, etc.) zum Prüfungstag   
+- Haben alle Admin-Rechte im [Examenskurs](https://mooc.hdm-stuttgart.de/course/view.php?id=111)?
 - Zugangsdatenbefinden sich im [Examenskurs](https://mooc.hdm-stuttgart.de/course/view.php?id=111)
    - Passwort zur Prüfung (Achtung: Passwort ändert sich jeden Tag!)
    - Einschreibeschlüssel
@@ -57,9 +60,9 @@ Nach Anmeldeschluss erhalten alle Prüflinge nochmal eine Infomail mit dem Prüf
 - Wenn der Nachteilsausgleich **nicht** bewilligt wird, muss diese Zeitverlängerung **von den Aufsichtspersonen** entfernt werden 
 - Schritt-für-Schritt-Anleitung zum Hinzufügen und Löschen von Überschreibungen befindet sich im Examenskurs
 
-## PDF-Bescheinigung & Credly-Badge
-- Teilnehmende können nach erfolgreichem Bestehen die PDF-Bescheinigung direkt im Kurs herunterladen
-- Bestehensgrenze: 75% -> 38 von 50 Punkte
+
+## Gebärdensprachdolmetschende
+- Wie handhaben wir das?
 
 
 ## Weitere offene Punkte
