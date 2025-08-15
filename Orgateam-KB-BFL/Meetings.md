@@ -1,4 +1,4 @@
-**Nächstes Meeting:** Fr. 16.05. um 11.30-12.30 Uhr  
+**Nächstes Meeting:** Fr. 18.08. um 14.00-15.00 Uhr  
 **ZOOM-Raum:** https://hdm-stuttgart-de.zoom-x.de/my/gzimmermann?pwd=b3FWOThhT1c3SklWTHQyMnFSRjhKZz09
 
 - [2025-08-18 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-08-18-orga-kb-bfl)
