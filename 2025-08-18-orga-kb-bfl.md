@@ -1,7 +1,7 @@
 - **Datum:** Mo. 18.08. um 14.00-15.00 Uhr  
-- **Anwesend:**     
-- **Entschuldigt:**  
-- **Fehlend:**   
+- **Anwesend:** Michael, Ann-Katrin, Xenia, Anton, Andrea, Anja, Sandra, Gottfried, Manu, Uwe
+- **Entschuldigt:** Regine, Laura, Bitty
+- **Fehlend:** Joschi?
 
 ## Agenda
 - Planung der nächsten Prüfungsrunde (1.9.-19.10.2025)
@@ -39,6 +39,13 @@ Bisher 15 Anmeldungen:
 - HFC Berlin: 3
 - HDM Stuttgart: 2
 
+### Nachteilsausgleich
+
+Frage in einfacher Sprache übersetzen?
+- Normal: Dolmetschung der Frage in DGS. Wenn der Prüfling die Frage nicht versteht, muss er/sie sich an die Aufsichtsperson wenden (mittels Übersetzung).
+- Andrea wird es so machen. Jede Frage, die der Prüfling nicht verstanden hat, sollte von ihr als Feedback dokumentiert werden.
+  - !! Gottfried: In Merkblatt für Aufsichtspersonen aufnehmen.
+
 ### Vorbereitungen 
 
 Nach Anmeldeschluss erhalten alle Prüflinge nochmal eine Infomail mit dem Prüfungsort und Kontaktdaten, daher:  
@@ -57,11 +64,8 @@ Nach Anmeldeschluss erhalten alle Prüflinge nochmal eine Infomail mit dem Prüf
 
 
 ## Gebärdensprachdolmetschende
-- Wie handhaben wir das?
-
-
-## Weitere offene Punkte
-
+- Prüflinge müssen das selbst bezahlen.
+- Keine Vereinfachung durch Dolmetschung. Prüflinge können über Dolmetscher(innen) die Aufsichtperson fragen.
 
 ## Nächste Sitzung:
-- xx.xx.2025 um xx.xx Uhr in https://hdm-stuttgart-de.zoom-x.de/my/gzimmermann?pwd=b3FWOThhT1c3SklWTHQyMnFSRjhKZz09
+- 30.10.2025 um 14.00 Uhr in https://hdm-stuttgart-de.zoom-x.de/my/gzimmermann?pwd=b3FWOThhT1c3SklWTHQyMnFSRjhKZz09
