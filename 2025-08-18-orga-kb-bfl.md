@@ -49,16 +49,11 @@ Nach Anmeldeschluss erhalten alle Prüflinge nochmal eine Infomail mit dem Prüf
 [Informationen & Materialien zum Prüfungstag](https://github.com/zimmermanng/KB-BFL/wiki/Informationen-&-Materialien-zum-Pr%C3%BCfungstag)  
 !! Laura: Nach Anmeldeschluss erhalten alle Hosts eine Mail mit allen wichtigen Infos (Anmeldungen etc.) und Materialien (Vorlage Protokollblatt & Teilnahmeliste, Anleitung Nachteilsausgleiche erstellen, etc.) zum Prüfungstag   
 - Haben alle Admin-Rechte im [Examenskurs](https://mooc.hdm-stuttgart.de/course/view.php?id=111)?
-- Zugangsdatenbefinden sich im [Examenskurs](https://mooc.hdm-stuttgart.de/course/view.php?id=111)
+- Zugangsdaten befinden sich im [Examenskurs](https://mooc.hdm-stuttgart.de/course/view.php?id=111)
    - Passwort zur Prüfung (Achtung: Passwort ändert sich jeden Tag!)
    - Einschreibeschlüssel
-   - Anleitung - Nachteilsausgleiche hinzufügen
+   - Schritt-für-Schritt-Anleitung: Hinzufügen und Löschen der Zeitverlängerung bei Nachteilsausgleich im Examenskurs
 - Bitte Merkblatt für Aufsichtspersonen durchlesen
-
-#### Nachteilsausgleiche
-- Laura stellt Zeitverlängerung für Nachteilsausgleiche im Vorfeld ein
-- Wenn der Nachteilsausgleich **nicht** bewilligt wird, muss diese Zeitverlängerung **von den Aufsichtspersonen** entfernt werden 
-- Schritt-für-Schritt-Anleitung zum Hinzufügen und Löschen von Überschreibungen befindet sich im Examenskurs
 
 
 ## Gebärdensprachdolmetschende
