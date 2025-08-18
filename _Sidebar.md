@@ -12,6 +12,7 @@
 - [IAAP-DACH-Webseite](https://github.com/zimmermanng/KB-BFL/wiki/IAAP-DACH-Webseite)
 - [Vereinbarung mit IAAP Global](https://github.com/zimmermanng/KB-BFL/wiki/Vereinbarung-mit-IAAP-Global)
 - [Meetings](https://github.com/zimmermanng/KB-BFL/wiki/Meetings)
+   - [2025-08-18 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-08-18-orga-kb-bfl)
    - [2025-05-16 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-05-16-orga-kb-bfl)
    - [2025-03-06 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-03-06-orga-kb-bfl)
    - [2025-01-16 Orga KB-BFL](https://github.com/zimmermanng/KB-BFL/wiki/2025-01-16-orga-kb-bfl)
