@@ -25,19 +25,19 @@
 Link zur Prüfungsanmeldung: https://forms.office.com/r/1H6vssTSvG?origin=lprLink  
 Anmeldeschluss 1 Woche vor dem jeweiligen Prüfungstermin.  
 
-Bisher 9 Anmeldungen:
+Bisher 15 Anmeldungen:
 - JKU Linz: 3 
    - Antrag auf Nachteilsausgleich (2)
    - Gebärdensprachdolmetscherin organisiert
 - TU Chemnitz: 2
 - ETH Zürich: 0
 - tollwerk Nürnberg: 0 
-- Atos Köln: 1
+- Atos Köln: 3
 - Uni Bielefeld: 1
 - Uni Siegen: 0
 - Atos Bydgoszcz (Polen): 0
-- HFC Berlin: 2
-- HDM Stuttgart: 0
+- HFC Berlin: 3
+- HDM Stuttgart: 2
 
 ### Vorbereitungen 
 
