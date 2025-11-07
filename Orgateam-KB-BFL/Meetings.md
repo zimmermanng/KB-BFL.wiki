@@ -1,4 +1,4 @@
-**Nächstes Meeting:** Do. 30.10.2025 um 14.00 Uhr
+**Nächstes Meeting:**  
 
 **ZOOM-Raum:** https://hdm-stuttgart-de.zoom-x.de/my/gzimmermann?pwd=b3FWOThhT1c3SklWTHQyMnFSRjhKZz09
 
