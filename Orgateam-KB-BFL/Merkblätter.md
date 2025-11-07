@@ -9,4 +9,3 @@ Die aktuelle Version der Merkblätter sind immer auf der Website von IAAP D-A-CH
 - Merkblatt für Nachteilsausgleich
 - Merkblatt für zentrale Prüfungs-Administration (siehe Ticket #31)
    - Kontaktperson während den Prüfungsterminen (Laura)
-   - Darf keine Aufsichtsperson sein
