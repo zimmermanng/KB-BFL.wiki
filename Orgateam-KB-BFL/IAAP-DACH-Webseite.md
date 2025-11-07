@@ -1,3 +1,3 @@
 Link zur IAAP DACH Webseite: https://iaap-dach.org/knowledge-badges/barrierefrei-lehren.html
 
-Laura hat Zugang zur Webseite; Anmeldung: https://www.iaap-dach.org/contao/login
+Regine hat Zugang zur Webseite; Anmeldung: https://www.iaap-dach.org/contao/login
