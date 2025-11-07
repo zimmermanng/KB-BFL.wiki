@@ -5,11 +5,10 @@
 - [Prüfungen ws2024](https://github.com/zimmermanng/KB-BFL/wiki/Pr%C3%BCfungen-ws2024)
 
 ## Prüfungsanmeldung
-- Anmeldung aktuell über die HdM: https://survey.hdm-stuttgart.de/271142 
-- Anmeldeschluss: immer 1 Woche vor der ersten Prüfung
+- Anmeldung läuft über IAAP-DACH
+   - Anmeldebestätigung muss derzeit manuell an die Teilnehmenden versendet werden   
+- Anmeldeschluss ist immer 1 Woche vor der anstehenden Prüfung (Regine entfernt die Prüfungsstandorte aus dem Anmeldeformular)
 - Rückmeldung an Prüflinge: eine Woche vor der Prüfung (nach Anmeldeschluss)
-- Laura, Gottfried und Anja haben Zugriff auf die Umfrage
-- In Zukunft Anmeldung möglichst über IAAP-DACH
 
 ## Examenskurs und Prüfungsfragen
 [Examen - Knowledge Badge "Barrierefrei lehren"](https://mooc.hdm-stuttgart.de/course/view.php?id=111) (streng geheim)
@@ -18,7 +17,6 @@
 - Nach jeder Prüfungsrunde eine Sicherung machen
  
 ### Feedback-Fragebogen
-
 - Evaluations-Fragebogen für nach der Prüfung wurde erstellt: 
    - Anja hat einen Entwurf gemacht: https://cloud.mi.hdm-stuttgart.de/index.php/s/2RRHoZqebx25woc
    - Angepasst in der Besprechung am 2024-10-17. Vorerst so verabschiedet.
