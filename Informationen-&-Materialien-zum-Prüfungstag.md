@@ -1,4 +1,4 @@
-## Prüfungsanmeldungen & Nachteilsausgleiche
+## Prüfungsanmeldungen
 
 Nach Anmeldeschluss (ca. 1 Woche vor der ersten Prüfung) erhaltet Ihr eine **Excel-Datei mit allen Anmeldungen zur Prüfung**. Bitte behandelt diese Daten vertraulich! 
 
