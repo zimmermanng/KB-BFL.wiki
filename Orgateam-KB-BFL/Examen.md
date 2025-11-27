@@ -13,7 +13,7 @@
 ## Examenskurs und Prüfungsfragen
 [Examen - Knowledge Badge "Barrierefrei lehren"](https://mooc.hdm-stuttgart.de/course/view.php?id=111) (streng geheim)
 - Prüfungsfragen sind auf der Cloud (passwortgeschützt): https://cloud.mi.hdm-stuttgart.de/index.php/s/MCJ2yDcq49aKkGB
-- Alle Prüfungsfragen befinden sich in einem Überordner im Examenskurs & müssen für jede Prüfungsrunde zum Examen hinzugefügt werden
+- Alle Prüfungsfragen befinden sich in der Fragensammlung des Examenskurs & müssen für jede Prüfungsrunde zum Examen hinzugefügt werden
 - Nach jeder Prüfungsrunde eine Sicherung machen
  
 ### Feedback-Fragebogen
