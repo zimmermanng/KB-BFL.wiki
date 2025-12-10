@@ -1,4 +1,4 @@
-**Nächstes Meeting:**  
+**Nächstes Meeting:** Mi 14.01.2026 um 15-16 Uhr  
 
 **ZOOM-Raum:** https://hdm-stuttgart-de.zoom-x.de/my/gzimmermann?pwd=b3FWOThhT1c3SklWTHQyMnFSRjhKZz09
 
