@@ -1,7 +1,3 @@
-Siehe Ticket #22
-
 ## Werbetext
-Bitte immer die neuste Version verwenden:
 
-[Werbetext Lernkurs Knowledge Badge](https://cloud.mi.hdm-stuttgart.de/index.php/s/WTfLjCAEEHSqNym)  
-[Werbetext Lernkurs Knowledge Badge v2](https://cloud.mi.hdm-stuttgart.de/index.php/s/bCHZwpyDDxoyA7f)
+Werbetexte sind abgelegt im Ordner [Werbung](https://github.com/zimmermanng/KB-BFL/tree/bf2d3649ac5d82144d81b637c8e21d8a4c9013e9/Werbung)  
