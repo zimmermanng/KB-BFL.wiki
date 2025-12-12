@@ -7,7 +7,7 @@
 
 Alle Materialien sind über den folgenden Link oder den Menüpunkt "Code" erreichbar: [KB-BFL Dateiablage](https://github.com/zimmermanng/KB-BFL).
 
-Nicht öffentliche und vertrauliche Unterlagen (bspw. die Prüfungsfragen) sind nicht in diesem GitHub-Projekt enthalten, sondern an einem separaten, geschützten Ablageort hinterlegt.
+**Hinweis:** Nicht öffentliche und vertrauliche Unterlagen (bspw. die Prüfungsfragen) sind nicht in diesem GitHub-Projekt enthalten, sondern an einem separaten, geschützten Ablageort hinterlegt.
 
 ## Ticketübersicht
 
