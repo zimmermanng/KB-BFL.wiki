@@ -9,3 +9,13 @@ Für den Ablauf der Prüfungsrunden sollte das [Merkblatt für die zentrale Prü
 Anhand des Merkblatts lassen sich für jede Prüfungsrunde zudem schnell und einfach Tickets erstellen (siehe [KB-BFL Prüfungsrunde Frühjahr 2026](https://github.com/zimmermanng/KB-BFL/milestone/2)).
 
 Ergänzend dazu kann die praktische Anleitung "[Verwaltung des Examenskurses in Moodle](https://github.com/zimmermanng/KB-BFL/tree/main/Anleitungen-Examenskurs/Verwaltung%20Examenskurs%20%26%20Pr%C3%BCfungsfragen)" verwendet werden.
+
+
+## Prüfungsanmeldung
+
+siehe Issue [Verwaltung der Prüfungsanmeldung](https://github.com/zimmermanng/KB-BFL/issues/11)
+
+- Anmeldung läuft derzeit über IAAP-DACH
+   - Anmeldebestätigung muss aktuell manuell an die Teilnehmenden versendet werden   
+- Anmeldeschluss ist immer 1 Woche vor der anstehenden Prüfung (Regine entfernt die Prüfungsstandorte aus dem Anmeldeformular)
+- Rückmeldung an Prüflinge: eine Woche vor der Prüfung (nach Anmeldeschluss)
