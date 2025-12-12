@@ -1,9 +1,3 @@
-## Prüfungsanmeldung
-- Anmeldung läuft derzeit über IAAP-DACH
-   - Anmeldebestätigung muss aktuell manuell an die Teilnehmenden versendet werden   
-- Anmeldeschluss ist immer 1 Woche vor der anstehenden Prüfung (Regine entfernt die Prüfungsstandorte aus dem Anmeldeformular)
-- Rückmeldung an Prüflinge: eine Woche vor der Prüfung (nach Anmeldeschluss)
-
 ## Examenskurs und Prüfungsfragen
 [Examen - Knowledge Badge "Barrierefrei lehren"](https://mooc.hdm-stuttgart.de/course/view.php?id=111) (streng geheim)
 - Prüfungsfragen sind auf der Cloud (passwortgeschützt): https://cloud.mi.hdm-stuttgart.de/index.php/s/MCJ2yDcq49aKkGB
