@@ -3,7 +3,7 @@
 [Home](https://github.com/zimmermanng/KB-BFL/wiki)
 - [Lernkurs](https://github.com/zimmermanng/KB-BFL/wiki/Lernkurs)
 - [Examen](https://github.com/zimmermanng/KB-BFL/wiki/Examen)
-- [Prüfungsrunden](https://github.com/zimmermanng/KB-BFL/wiki/Pr%C3%BCfungsrunden)
+- [Prüfungsrunden & Ablauf](https://github.com/zimmermanng/KB-BFL/wiki/Pr%C3%BCfungsrunden)
 - [Werbung](https://github.com/zimmermanng/KB-BFL/wiki/Werbung)
 - [Merkblätter](https://github.com/zimmermanng/KB-BFL/wiki/Merkbl%C3%A4tter)
 - [Informationen & Materialien zum Prüfungstag](https://github.com/zimmermanng/KB-BFL/wiki/Informationen-&-Materialien-zum-Pr%C3%BCfungstag)
