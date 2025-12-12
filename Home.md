@@ -3,9 +3,19 @@
 
 [Konzept KB-BFL V2](https://github.com/zimmermanng/KB-BFL/blob/bf2d3649ac5d82144d81b637c8e21d8a4c9013e9/2024-07-18%20Beschluss%20Beirat/Konzept.KnowledgeBadge-Bf-lehren.V2.genehmigt-IAAP-DACH-Beirat-2024-07-18.docx) (vom IAAP-DACH Beirat am 18.07.2024 genehmigt)
 
+## Dateiablage
+
+Alle Materialien sind über den folgenden Link oder den Menüpunkt "Code" erreichbar: [KB-BFL Dateiablage](https://github.com/zimmermanng/KB-BFL).
+
+Nicht öffentliche und vertrauliche Unterlagen (bspw. die Prüfungsfragen) sind nicht in diesem GitHub-Projekt enthalten, sondern an einem separaten, geschützten Ablageort hinterlegt.
+
 ## Ticketübersicht
 
-Die Tickets findet ihr im alten Gitlab unter dem Menüpunkt "Issues": [Ticketübersicht](https://gitlab.bf-hdm.de/shuffle/ap-07/-/issues/?sort=title_asc&state=opened&label_name%5B%5D=Orgateam&first_page_size=20)
+Die Übersicht aller Projekt-Issues ist über den folgenden Link oder den Menüpunkt "Issues" erreichbar: [KB-BFL Issues](https://github.com/zimmermanng/KB-BFL/issues)
+
+Die Issues können über Labels wie bspw. "Orgateam" oder "Prüfungsrunde SS2026" gefiltert werden.
+
+Für die Prüfungsrunde im Frühjahr 2026 wurde ein eigener Milestone mit allen zugehörigen Issues angelegt: [KB-BFL Prüfung Frühjahr 2026](https://github.com/zimmermanng/KB-BFL/milestone/2).
 
 ## NDAs für Orgateam-Mitarbeitende
 - [x] Anja
