@@ -25,6 +25,8 @@ Für jede anstehende Prüfungsrunde müssen 50 Prüfungsfragen aus dem Fragenpoo
 **Kann ggf. künftig aus Examenskurs entfernt werden**
 
 ## Badge & Bescheinigung
+Bestehensgrenze: 75% (38 von 50 Punkte)
+
 - Credly-Badge wird von IAAP Global ausgestellt **!! Kann sich künftig ändern**
   - Prüfungsergebnisse müssen hierfür an IAAP Global weitergeleitet werden 
 - PDF-Bescheinigung wird von IAAP D-A-CH ausgestellt (durch uns)
