@@ -1,8 +1,17 @@
-## Examenskurs und Prüfungsfragen
-[Examen - Knowledge Badge "Barrierefrei lehren"](https://mooc.hdm-stuttgart.de/course/view.php?id=111) (streng geheim)
-- Prüfungsfragen sind auf der Cloud (passwortgeschützt): https://cloud.mi.hdm-stuttgart.de/index.php/s/MCJ2yDcq49aKkGB
-- Alle Prüfungsfragen befinden sich in der Fragensammlung des Examenskurs & müssen für jede Prüfungsrunde zum Examen hinzugefügt werden
-- Nach jeder Prüfungsrunde eine Sicherung machen
+## Examenskurs
+Link zum Examenskurs: [Examen - Knowledge Badge "Barrierefrei lehren"](https://mooc.hdm-stuttgart.de/course/view.php?id=111)
+
+Nützliche Unterlagen:
+- [Praktische Anleitung zur Verwaltung des Examenskurses in Moodle](https://github.com/zimmermanng/KB-BFL/tree/main/Anleitungen-Examenskurs/Verwaltung%20Examenskurs%20%26%20Pr%C3%BCfungsfragen)
+- [Schritt-für-Schritt-Anleitung zum Einstellen der Zeitverlängerung bei Nachteilsausgleichen in Moodle](https://github.com/zimmermanng/KB-BFL/tree/44f3c2f2d7219a321b45aa2266c3ea26db497c9f/Anleitungen-Examenskurs/Nachteilsausgleiche)
+
+Siehe Ticket [Verwaltung des Examenskurs](https://github.com/zimmermanng/KB-BFL/issues/10)
+
+## Prüfungsfragen
+
+Die Prüfungsfragen sind vertraulich und befinden sind nicht in diesem GitHub-Projekt. Diese sind an einem separaten, geschützten Ablageort hinterlegt.
+
+Für jede anstehende Prüfungsrunde müssen 50 Prüfungsfragen aus dem Fragenpool ausgewählt werden, siehe Ticket [Prüfungsfragen aus Fragenpool auswählen](https://github.com/zimmermanng/KB-BFL/issues/9)
  
 ### Feedback-Fragebogen
 - Evaluations-Fragebogen für nach der Prüfung wurde erstellt: 
@@ -13,9 +22,6 @@
 - Laura hat den Feedback-Fragebogen in Examenskurs erstellt
    - !! Prüfungstermine müssen jede Prüfungsrunde angepasst werden
 
-### Kurseinstellung
-
-Kurseinstellungen müssen vor jeder Prüfungsrunde überprüft werden
 
 ### Badge & Bescheinigung
 
