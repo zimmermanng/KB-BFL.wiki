@@ -13,18 +13,18 @@ Die Prüfungsfragen sind vertraulich und befinden sind nicht in diesem GitHub-Pr
 
 Für jede anstehende Prüfungsrunde müssen 50 Prüfungsfragen aus dem Fragenpool ausgewählt werden, siehe Ticket [Prüfungsfragen aus Fragenpool auswählen](https://github.com/zimmermanng/KB-BFL/issues/9)
  
-### Feedback-Fragebogen
+## Feedback-Fragebogen
 - Evaluations-Fragebogen für nach der Prüfung wurde erstellt: 
-   - Anja hat einen Entwurf gemacht: https://cloud.mi.hdm-stuttgart.de/index.php/s/2RRHoZqebx25woc
+   - Anja hat einen Entwurf gemacht: [Feedback-Fragebogen](https://github.com/zimmermanng/KB-BFL/tree/d30d8f00d3b37a06e297aee37c55928f840cd2a3/Evaluation%20Pr%C3%BCfungsrunden/FragebogenNachKlausur)
    - Angepasst in der Besprechung am 2024-10-17. Vorerst so verabschiedet.
    - alle Fragen sind optional
    - Freitext-Möglichkeit zu jeder Frage hinzufügen
 - Laura hat den Feedback-Fragebogen in Examenskurs erstellt
    - !! Prüfungstermine müssen jede Prüfungsrunde angepasst werden
 
+**Kann ggf. künftig aus Examenskurs entfernt werden**
 
-### Badge & Bescheinigung
-
-- Credly-Badge wird von IAAP Global ausgestellt
-  - Prüfungsergebnisse müssen hierfür an IAAP Global weitergeleitet werden
+## Badge & Bescheinigung
+- Credly-Badge wird von IAAP Global ausgestellt **!! Kann sich künftig ändern**
+  - Prüfungsergebnisse müssen hierfür an IAAP Global weitergeleitet werden 
 - PDF-Bescheinigung wird von IAAP D-A-CH ausgestellt (durch uns)
