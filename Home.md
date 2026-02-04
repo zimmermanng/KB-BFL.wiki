@@ -1,4 +1,4 @@
-**Kontakt-Email:** bf-lehren@hdm-stuttgart.de (bei Antwort immer bf-lehren@hdm-stuttgart.de in CC). Verteiler: @gottfried.zimmermann @laura.eppler @ann-katrin.boehm @sven.bittenbinder @uwe.dombeck @anja.gutjahr @michael.johannfunke  
+**Kontakt-Email:** bf-lehren@hdm-stuttgart.de (bei Antwort immer bf-lehren@hdm-stuttgart.de in CC). Verteiler: Orgateam KB-EAA.
 **Telefon-Hotline:** +49 711 8923-2682 (Laura Eppler) **TODO: Muss geändert werden**  
 
 [Konzept KB-BFL V2](https://github.com/zimmermanng/KB-BFL/blob/bf2d3649ac5d82144d81b637c8e21d8a4c9013e9/2024-07-18%20Beschluss%20Beirat/Konzept.KnowledgeBadge-Bf-lehren.V2.genehmigt-IAAP-DACH-Beirat-2024-07-18.docx) (vom IAAP-DACH Beirat am 18.07.2024 genehmigt)
@@ -17,11 +17,5 @@ Die Issues können über Labels wie bspw. "Orgateam" oder "Prüfungsrunde SS2026
 
 Für die Prüfungsrunde im Frühjahr 2026 wurde ein eigener Milestone mit allen zugehörigen Issues angelegt: [KB-BFL Prüfung Frühjahr 2026](https://github.com/zimmermanng/KB-BFL/milestone/2).
 
-## NDAs für Orgateam-Mitarbeitende
-- [x] Anja
-- [x] Ann-Katrin
-- [x] Laura
-- [x] Sven
-- [x] Uwe
-- [ ] Michael?
-- [ ] Wer noch?
+## Prüfungsrunden
+- [4. Prüfungsrunde, Jun-Jul 2026](4-pruefungsrunde-jun-jul-2026)
