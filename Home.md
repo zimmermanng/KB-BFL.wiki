@@ -19,3 +19,7 @@ Für die Prüfungsrunde im Frühjahr 2026 wurde ein eigener Milestone mit allen 
 
 ## Prüfungsrunden
 - [4. Prüfungsrunde, Jun-Jul 2026](4-pruefungsrunde-jun-jul-2026)
+
+## Webinare
+
+- 2024-10-02 [Webinar: Knowledge Badge "Barrierefrei lehren"](https://barrierefreiheit.hdm-stuttgart.de/2024/09/25/webinar-knowledge-badge-barrierefrei-lehren/)
