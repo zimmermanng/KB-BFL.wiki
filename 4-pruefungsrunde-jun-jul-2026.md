@@ -1,0 +1,3 @@
+# 4. Prüfungsrunde: Juni-Juli 2026
+
+... Hier werden die Prüfungstermine und -orte gelistet ...
