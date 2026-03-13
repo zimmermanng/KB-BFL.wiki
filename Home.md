@@ -1,25 +1,19 @@
-**Kontakt-Email:** bf-lehren@hdm-stuttgart.de (bei Antwort immer bf-lehren@hdm-stuttgart.de in CC). Verteiler: Orgateam KB-EAA.
-**Telefon-Hotline:** +49 711 8923-2682 (Laura Eppler) **TODO: Muss geändert werden**  
+# Willkommen zum Github-Wiki des KB-BFL
 
-[Konzept KB-BFL V2](https://github.com/zimmermanng/KB-BFL/blob/bf2d3649ac5d82144d81b637c8e21d8a4c9013e9/2024-07-18%20Beschluss%20Beirat/Konzept.KnowledgeBadge-Bf-lehren.V2.genehmigt-IAAP-DACH-Beirat-2024-07-18.docx) (vom IAAP-DACH Beirat am 18.07.2024 genehmigt)
+Hier finden Sie Informationen zum Knowledge Badge KB-BFL, das von [IAAP-DACH](https://iaap-dach.org) herausgegeben wird.
 
-## Dateiablage
+## Syllabus
 
-Alle Materialien sind über den folgenden Link oder den Menüpunkt "Code" erreichbar: [KB-BFL Dateiablage](https://github.com/zimmermanng/KB-BFL).
+- KB-BFL Syllabus 1.0: [Word](https://github.com/zimmermanng/KB-BFL/blob/main/Syllabus/Syllabus%20f%C3%BCr%20Lernkurs%20KB-BFL%20v1.0.docx)
 
-**Hinweis:** Nicht öffentliche und vertrauliche Unterlagen (bspw. die Prüfungsfragen) sind nicht in diesem GitHub-Projekt enthalten, sondern an einem separaten, geschützten Ablageort hinterlegt.
+## Prüfungen
 
-## Ticketübersicht
-
-Die Übersicht aller Projekt-Issues ist über den folgenden Link oder den Menüpunkt "Issues" erreichbar: [KB-BFL Issues](https://github.com/zimmermanng/KB-BFL/issues)
-
-Die Issues können über Labels wie bspw. "Orgateam" oder "Prüfungsrunde SS2026" gefiltert werden.
-
-Für die Prüfungsrunde im Frühjahr 2026 wurde ein eigener Milestone mit allen zugehörigen Issues angelegt: [KB-BFL Prüfung Frühjahr 2026](https://github.com/zimmermanng/KB-BFL/milestone/2).
-
-## Prüfungsrunden
 - [4. Prüfungsrunde, Jun-Jul 2026](4-pruefungsrunde-jun-jul-2026)
 
 ## Webinare
 
 - 2024-10-02 [Webinar: Knowledge Badge "Barrierefrei lehren"](https://barrierefreiheit.hdm-stuttgart.de/2024/09/25/webinar-knowledge-badge-barrierefrei-lehren/)
+
+## Kontakt
+
+- Feedback und Fragen bitte per Email an [bf-lehren@hdm-stuttgart.de](bf-lehren@hdm-stuttgart.de)
