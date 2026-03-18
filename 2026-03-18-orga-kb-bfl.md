@@ -26,7 +26,7 @@ Agenda auf Basis von https://github.com/zimmermanng/KB-BFL-Top-Secret/issues/1.
 
 ## Auswahl der Prüfungsfragen
 
-Siehe [Ordner "Examensfragen"](https://github.com/zimmermanng/KB-BFL-Top-Secret/tree/main/Examensfragen%20(geheim))
+Siehe separates Repository "KB-BFL-Top-Secret"
 
 ## Planung der kommenden Prüfungsrunden
 
