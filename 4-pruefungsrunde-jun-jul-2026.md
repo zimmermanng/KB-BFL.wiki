@@ -2,7 +2,7 @@
 
 Prüfungstermine und -orte:
 - HFC Berlin: Fr 26.06.2026 um 14.00 Uhr
-- ETH Zürich: Do 02.07.2026 um 10.00 Uhr, Raum HG E 21
+- ETH Zürich: Do 02.07.2026 um 10.00 Uhr, [Raum HG E 21, Rämistrasse 101, Zürich](https://ethz.ch/content/dam/ethz/associates/services/Service/raeume-und-gebaeude/rektoratsraeume/files/foyerhguebersichtsplaene/%C3%9Cbersichtsplan_HG_%20E-Stock.pdf)
 - Nürnberg: Fr 17.07.2026 um 14:00 Uhr
 - Stuttgart: Fr 24.07.2026 um 14.00 Uhr
  
