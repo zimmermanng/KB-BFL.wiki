@@ -48,5 +48,3 @@ Siehe separates Repository "KB-BFL-Top-Secret"
 
 ## Nächste Termine
 - Orgateam: Mi 20.05. um 10.00 Uhr 
-
-Nächste Besprechungstermine:
