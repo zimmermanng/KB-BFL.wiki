@@ -4,5 +4,5 @@ Prüfungstermine und -orte:
 - Stuttgart: Fr 24.07.2026 um 14.00 Uhr
 - HFC Berlin: Fr 26.06.2026 um 14.00 Uhr
 - ETH Zürich: Do 02.07.2026 um 10.00 Uhr
-- Nürnberg: Freitag, 17.07.2026 um 14:00 Uhr
+- Nürnberg: Fr 17.07.2026 um 14:00 Uhr
  
