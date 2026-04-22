@@ -11,4 +11,4 @@ Prüfungstermine und -orte:
 - Nürnberg: Fr 17.07.2026 um 14:00 Uhr
 - Stuttgart: Fr 24.07.2026 um 14.00 Uhr
 - TU Chemnitz: Mi 29.07.2026 um 13.00 Uhr
- 
+- atos Poland (tbd)
