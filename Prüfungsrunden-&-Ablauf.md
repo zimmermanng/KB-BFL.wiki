@@ -1,4 +1,4 @@
-- [Prüfungen ss2026](https://github.com/zimmermanng/KB-BFL/wiki/Pr%C3%BCfungen-ss2026)
+- [Prüfungen ss2026](https://github.com/zimmermanng/KB-BFL)
 - [Prüfungen ws2025](https://github.com/zimmermanng/KB-BFL/wiki/Pr%C3%BCfungen-ws2025)
 - [Prüfungen ss2025](https://github.com/zimmermanng/KB-BFL/wiki/Pr%C3%BCfungen-ss2025)
 - [Prüfungen ws2024](https://github.com/zimmermanng/KB-BFL/wiki/Pr%C3%BCfungen-ws2024)
@@ -13,9 +13,4 @@ Ergänzend dazu kann die praktische Anleitung "[Verwaltung des Examenskurses in 
 
 ## Prüfungsanmeldung
 
-siehe Issue [Verwaltung der Prüfungsanmeldung](https://github.com/zimmermanng/KB-BFL/issues/11)
-
-- Anmeldung läuft derzeit über IAAP-DACH
-   - Anmeldebestätigung muss aktuell manuell an die Teilnehmenden versendet werden   
-- Anmeldeschluss ist immer 1 Woche vor der anstehenden Prüfung (Regine entfernt die Prüfungsstandorte aus dem Anmeldeformular)
-- Rückmeldung an Prüflinge: eine Woche vor der Prüfung (nach Anmeldeschluss)
+Kommt bald...
