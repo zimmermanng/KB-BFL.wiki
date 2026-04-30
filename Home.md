@@ -8,7 +8,7 @@ Hier finden Sie Informationen zum Knowledge Badge KB-BFL, das von [IAAP-DACH](ht
 
 ## Prüfungen
 
-- [4. Prüfungsrunde, Jun-Jul 2026](4-pruefungsrunde-jun-jul-2026)
+Informationen zur laufenden Prüfungsrunde finden Sie [auf der Homepage des github-Repositories](https://github.com/zimmermanng/KB-BFL).
 
 Die Prüfungsgebühr beträgt 50€ für IAAP-Mitglieder bzw. 100€ für Nicht-Mitglieder.
 
