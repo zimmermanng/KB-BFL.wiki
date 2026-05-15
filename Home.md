@@ -13,6 +13,7 @@ Hier finden Sie Informationen zum Knowledge Badge KB-BFL, das von [IAAP-DACH](ht
 - 60 Minuten (zusätzliche Zeit kann als Nachteilsausgleich beantragt werden)
 - Präsenzprüfung
 - Geschlossenes Buch
+- Bestehensgrenze: 75% von 50 Punkten, d.h. ab 38 Punkten hat man bestanden
 
 Die Prüfung wird sich auf folgende Themen aus den Materialien beziehen:
 
