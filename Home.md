@@ -9,7 +9,7 @@ Hier finden Sie Informationen zum Knowledge Badge KB-BFL, das von [IAAP-DACH](ht
 ## Prüfungen
 
 - 50 Fragen
-- Einfachauswahl
+- Einfachauswahl: 1 Antwort aus 4 auswählen
 - 60 Minuten (zusätzliche Zeit kann als Nachteilsausgleich beantragt werden)
 - Präsenzprüfung
 - Geschlossenes Buch
