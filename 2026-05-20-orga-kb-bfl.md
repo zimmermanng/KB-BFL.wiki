@@ -1,26 +1,24 @@
 # KB-BFL Orgateam 2026-05-20: Protokoll
 
-Teilnahme: Gottfried, Michael, Regine, Anton, Laura, Joschi, Sandra, Uwe, Manu, Sven, Andrea
+Teilnahme: Gottfried, MichaelD, Regine, Anton, Laura, Joschi, Sandra, Uwe, Manu, Sven, Andrea
 
-Entschuldigt: 
+Entschuldigt: -
 
-Fehlend: Xenia, Dina, Béa, Uwe, Michael, Claudius, Joschi, Anton, Manu, Sven, Dina, Sandra, Regine, Jenna, Laura, Michael
-
-Agenda:
-
-## Begrüßung 
+Fehlend: Xenia, Dina, Béa, Claudius, Sandra, Jenna, Laura, MichaelJ
 
 ## Stand der Anmeldungen für die 4. Prüfungsrunde
 
+- Siehe [Teilnehmerliste.KB-BFL.Pr%C3%BCfungsrunde4.xlsx](https://github.com/zimmermanng/KB-BFL-Top-Secret/blob/main/2026-06f%20Vierte%20Pr%C3%BCfungsrunde/Teilnehmerliste.KB-BFL.Pr%C3%BCfungsrunde4.xlsx)
+
 ## Organisation der 4. Prüfungsrunde
 
--[x] Aufruf zum Mitmachen
--[x] Prüfungsorte melden sich mit Prüfungsdaten
--[x] Prüfungen werden bekannt gemacht (Newsletter, LinkedIn)
--[ ] Prüflinge melden sich an, bis 1 Woche vor Prüfungstermin
--[ ] Prüflinge und Austragungsorte werden benachrichtigt (von zentraler Administration)
--[ ] Prüfungen werden geschrieben an Austragungsorten
--[ ] Erfolgreiche Prüflinge bekommen Badge
+- [x] Aufruf zum Mitmachen
+- [x] Prüfungsorte melden sich mit Prüfungsdaten
+- [x] Prüfungen werden bekannt gemacht (Newsletter, LinkedIn)
+- [ ] Prüflinge melden sich an, bis 1 Woche vor Prüfungstermin
+- [ ] Prüflinge und Austragungsorte werden benachrichtigt (von zentraler Administration)
+- [ ] Prüfungen werden geschrieben an Austragungsorten
+- [ ] Erfolgreiche Prüflinge bekommen Badge
 
 ## Digital Badge
 
