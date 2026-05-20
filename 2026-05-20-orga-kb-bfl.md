@@ -21,6 +21,8 @@ Außerdem kommt hinzu:
 
 ## Organisation der 4. Prüfungsrunde
 
+[Anmeldeformular](https://survey.hdm-stuttgart.de/992574?lang=de)
+
 - [x] Aufruf zum Mitmachen
 - [x] Prüfungsorte melden sich mit Prüfungsdaten
 - [x] Prüfungen werden bekannt gemacht (Newsletter, LinkedIn)
