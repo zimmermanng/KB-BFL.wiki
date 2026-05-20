@@ -34,7 +34,7 @@ Außerdem kommt hinzu:
 - [Preismodelle](https://github.com/zimmermanng/KB-BFL-Top-Secret/blob/main/DigitalBadge/2026-03-12.DigitalBadges.Preismodelle_.pdf)
 - [Übersicht](https://github.com/zimmermanng/KB-BFL-Top-Secret/blob/main/DigitalBadge/2026-05-06.Einsch%C3%A4tzungVonMichael.pdf)
 
-VirtualBadge
+[VirtualBadge.io](https://www.virtualbadge.io/de)
 - Scheint die beste Option für uns zu sein
 - Michael fragt im Namen des Vereins nach einem günstigen Vertrag
 
