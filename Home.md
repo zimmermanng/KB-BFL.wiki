@@ -28,6 +28,10 @@ Informationen zur laufenden Prüfungsrunde finden Sie [auf der KB-BFL Homepage](
 
 Die Prüfungsgebühr beträgt 50€ für IAAP-Mitglieder bzw. 100€ für Nicht-Mitglieder.
 
+## Orgateam
+
+[Meetings und Protokolle](https://github.com/zimmermanng/KB-BFL/wiki/Meetings)
+
 ## Webinare
 
 - 2024-10-02 [Webinar: Knowledge Badge "Barrierefrei lehren"](https://barrierefreiheit.hdm-stuttgart.de/2024/09/25/webinar-knowledge-badge-barrierefrei-lehren/)
