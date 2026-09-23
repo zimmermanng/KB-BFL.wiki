@@ -30,7 +30,7 @@ Fehlend: MichaelJ, Andrea, Joschi, Dina, Bea, Regine, MichaelD
   - NRW? (Xenia)
   - Nürnberg? (Joschi)
   - Siegen (Sven)
-  - Stuttgart (Gottfried)
+  - Stuttgart (Gottfried): Fr 05.02.2027 um 15.00 Uhr
   - Wien (Laura)
   - Zürich (Manu, Anton): tent. 16.03.2027
 - Fragen für 5. Prüfungsrunde aussuchen bis 31.12.2026 (Sven, Sandra, Laura, Gottfried)
