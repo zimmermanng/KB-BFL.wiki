@@ -25,6 +25,7 @@ Fehlend: MichaelJ, Andrea, Joschi, Dina, Bea, Regine, MichaelD
   - Berlin (Sandra)
   - Bielefeld? (Michael J.)
   - Chemnitz (Uwe)
+  - Dortmund (Xenia): Di 16. oder Mi 17.03.2027 (Nachmeldung am 08.10.2026)
   - Linz? (Andrea, Klaus)
   - München? (Michael D.)
   - NRW? (Xenia)
