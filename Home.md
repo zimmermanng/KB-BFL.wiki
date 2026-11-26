@@ -30,7 +30,7 @@ Die Prüfungsgebühr beträgt 50€ für IAAP-Mitglieder bzw. 100€ für Nicht-
 
 ## Orgateam
 
-- [Meetings und Protokolle](https://github.com/zimmermanng/KB-BFL-Top-Secret/Protokolle)
+- [Meetings und Protokolle](https://github.com/zimmermanng/KB-BFL-Top-Secret/tree/main/Protokolle)
 
 ## Webinare
 
