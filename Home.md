@@ -28,9 +28,11 @@ Informationen zur laufenden Prüfungsrunde finden Sie [auf der KB-BFL Homepage](
 
 Die Prüfungsgebühr beträgt 50€ für IAAP-Mitglieder bzw. 100€ für Nicht-Mitglieder.
 
-## Orgateam
+## Probelauf
 
-- [Meetings und Protokolle](https://github.com/zimmermanng/KB-BFL-Top-Secret/tree/main/Protokolle)
+Zur Gewöhnung an die Prüfungsumgebung (Moodle-Basis) gibt es einen Probekurs:
+- Zuerst registrieren auf der [MOOC-Plattform des Kompetenzzentrums](https://mooc.hdm-stuttgart.de)
+- Dann dem Kurs [Probeexamen - KB-BFL](https://mooc.hdm-stuttgart.de/course/view.php?id=111) beitreten
 
 ## Webinare
 
